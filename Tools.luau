@@ -1,15 +1,19 @@
--- Script Loader with pcall protection
 local function loadScript(name, url)
-    local success, err = pcall(function()
+    local ok, err = pcall(function()
         loadstring(game:HttpGet(url))()
     end)
-    if not success then
-        warn(("Failed to load %s: %s"):format(name, tostring(err)))
+    if not ok then
+        warn(("[Loader] %s failed: %s"):format(name, tostring(err)))
+    else
+        print(("[Loader] %s loaded"):format(name))
     end
 end
 
--- Load Infinite Yield
+-- 1. Infinite Yield
 loadScript("Infinite Yield", "https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source")
 
--- Load Dex++
-loadScript("Dex++", "https://github.com/AZYsGithub/DexPlusPlus/releases/latest/download/out.lua")
+-- 2. Dex++ (GitHub release)
+loadScript("Dex++ (GitHub)", "https://github.com/AZYsGithub/DexPlusPlus/releases/latest/download/out.lua")
+
+-- 3. Dex Explorer (rawscripts mirror)
+loadScript("Dex Explorer (rawscripts)", "https://rawscripts.net/raw/Universal-Script-Dex-Explorer-DPP-73687")
