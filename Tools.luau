@@ -3,24 +3,24 @@
 -- ============================================================
 --
 --  +------------------------------------------------------+
---  ¦              HOW TO ADD NEW STUFF                    ¦
---  ¦------------------------------------------------------¦
---  ¦                                                      ¦
---  ¦  1. Scroll to "YOUR TABS & OPTIONS GO HERE"          ¦
---  ¦                                                      ¦
---  ¦  2. Make a tab:                                      ¦
---  ¦       local myTab = GUI:Tab("Tab Name")              ¦
---  ¦                                                      ¦
---  ¦  3. Add options to it:                               ¦
---  ¦       myTab:Label("Section Title")                   ¦
---  ¦       myTab:Toggle("Feature Name", false, callback)  ¦
---  ¦       myTab:Slider("Speed", 1, 100, 16, callback)    ¦
---  ¦       myTab:Input("Label", "placeholder", callback)  ¦
---  ¦       myTab:Button("Click Me", callback)             ¦
---  ¦       myTab:Dropdown("Pick One",                     ¦
---  ¦           {"Option A","Option B"}, callback)         ¦
---  ¦                                                      ¦
---  ¦  That's it. Nothing else to touch.                   ¦
+--  Â¦              HOW TO ADD NEW STUFF                    Â¦
+--  Â¦------------------------------------------------------Â¦
+--  Â¦                                                      Â¦
+--  Â¦  1. Scroll to "YOUR TABS & OPTIONS GO HERE"          Â¦
+--  Â¦                                                      Â¦
+--  Â¦  2. Make a tab:                                      Â¦
+--  Â¦       local myTab = GUI:Tab("Tab Name")              Â¦
+--  Â¦                                                      Â¦
+--  Â¦  3. Add options to it:                               Â¦
+--  Â¦       myTab:Label("Section Title")                   Â¦
+--  Â¦       myTab:Toggle("Feature Name", false, callback)  Â¦
+--  Â¦       myTab:Slider("Speed", 1, 100, 16, callback)    Â¦
+--  Â¦       myTab:Input("Label", "placeholder", callback)  Â¦
+--  Â¦       myTab:Button("Click Me", callback)             Â¦
+--  Â¦       myTab:Dropdown("Pick One",                     Â¦
+--  Â¦           {"Option A","Option B"}, callback)         Â¦
+--  Â¦                                                      Â¦
+--  Â¦  That's it. Nothing else to touch.                   Â¦
 --  +------------------------------------------------------+
 --
 -- ============================================================
@@ -152,7 +152,7 @@ TitleLabel.Position = UDim2.new(0, 10, 0, 0)
 TitleLabel.BackgroundTransparency = 1
 
 
-TitleLabel.Text = "VividCheats©"
+TitleLabel.Text = "VividCheatsÂ©"
 
 
 local RunService = game:GetService("RunService")
@@ -853,15 +853,15 @@ end
 
 -- ============================================================
 -- +----------------------------------------------------------+
--- ¦          YOUR TABS & OPTIONS GO HERE                     ¦
--- ¦                                                          ¦
--- ¦  Pattern:                                                ¦
--- ¦    local myTab = GUI:Tab("Name")                         ¦
--- ¦    myTab:Label("Section")                                ¦
--- ¦    myTab:Toggle("Feature", false, function(on) end)      ¦
--- ¦    myTab:Slider("Speed", 1, 100, 16, function(v) end)    ¦
--- ¦    myTab:Button("Do Thing", function() end)              ¦
--- ¦    myTab:Dropdown("Mode",{"A","B"},function(v) end)      ¦
+-- Â¦          YOUR TABS & OPTIONS GO HERE                     Â¦
+-- Â¦                                                          Â¦
+-- Â¦  Pattern:                                                Â¦
+-- Â¦    local myTab = GUI:Tab("Name")                         Â¦
+-- Â¦    myTab:Label("Section")                                Â¦
+-- Â¦    myTab:Toggle("Feature", false, function(on) end)      Â¦
+-- Â¦    myTab:Slider("Speed", 1, 100, 16, function(v) end)    Â¦
+-- Â¦    myTab:Button("Do Thing", function() end)              Â¦
+-- Â¦    myTab:Dropdown("Mode",{"A","B"},function(v) end)      Â¦
 -- +----------------------------------------------------------+
 -- ============================================================
 
